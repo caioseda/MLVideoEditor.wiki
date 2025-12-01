@@ -42,15 +42,95 @@ Um médico segmenta manualmente regiões do bolo alimentar que não foram deglut
 
 Um especialista em exames de videofluoroscopia está segmentando a área laríngea em um frame específico. Durante o processo, ele identifica um pequeno erro e tenta corrigi-lo. No entanto, ao tentar editar a máscara desenhada, percebe que o sistema não oferece uma ferramenta para apagar apenas parte da segmentação: a única opção disponível é remover toda a máscara do frame e refazer o processo. 
 
-## 3. Documentação Técnica do Projeto
+## Documentação Técnica do Projeto
 
-<!-- Falta ainda colocar os req func e nao func, descricao da arquitetura, modelo funcional e sobre o código. -->
-
-<!-- Esta seção da Wiki se destina a pessoas que queiram reutilizar, total ou parcialmente, o seu programa. Portanto, ofereça todas as informações necessárias. Os três itens a seguir são os mais utilizados. Escolha com o(a) orientador(a) do projeto quais destes itens devem ser incluídos. Para cada item incluído, crie uma seção específica.
+Esta seção da Wiki se destina a pessoas que queiram reutilizar, total ou parcialmente, o seu programa. Portanto, ofereça todas as informações necessárias. Os três itens a seguir são os mais utilizados. Escolha com o(a) orientador(a) do projeto quais destes itens devem ser incluídos. Para cada item incluído, crie uma seção específica.
 - Especificação de requisitos funcionais e não-funcionais do sotware
 - Descrição ou modelo de arquitetura, dados, semântica ou outra dimensão relevante do software
 - Descrição ou modelo funcional do software
-- Sobre o código (detalhes da linguagem ou da técnica de programação utilizada, da estratégia de comentários em linha, das diretivas de compilação, se houver, etc.)-->
+- Sobre o código (detalhes da linguagem ou da técnica de programação utilizada, da estratégia de comentários em linha, das diretivas de compilação, se houver, etc.)
+
+## 3. Documentação Técnica do Projeto
+
+### Especificação de Requisitos Funcionais e Não Funcionais
+#### 1. Requisitos Funcionais (RF)
+
+##### 1.1 Carregamento e Gerenciamento de Vídeos
+  - RF01. O sistema deve permitir carregar arquivos de vídeo nos formatos AVI e MP4.
+  - RF02. O usuário deve poder carregar vídeos através de um botão para carregar vídeo.
+  - RF03. O usuário deve poder carregar vídeos via drag and drop na janela principal.
+  - RF04. O sistema deve exibir uma mensagem de erro quando um formato não suportado for carregado.
+  - RF05. O sistema deve permitir apenas um vídeo carregado por vez.
+
+##### 1.2 Player de Vídeo
+
+  - RF06. O sistema deve oferecer botões de play e pause.
+  - RF07. O sistema deve permitir avançar um frame por vez.
+  - RF08. O sistema deve permitir retroceder um frame por vez.
+  - RF09. O sistema deve fornecer uma timeline interativa para navegação rápida.
+  - RF10. O sistema deve permitir navegar diretamente para qualquer frame de interesse salvo.
+  - RF11. O sistema deve exibir o número do frame atual e a duração total do vídeo.
+  - RF12. O sistema deve permitir habilitar/desabilitar o loop do vídeo.
+  - RF13. O sistema deve fornecer atalhos de teclado para navegação:
+      - Barra de espaço: play/pause
+      - Seta direita: avançar frame
+      - Seta esquerda: retroceder frame
+
+##### 1.3 Gestão de Frames de Interesse
+
+  - RF14. O usuário deve poder criar um frame de interesse a partir do frame atual.
+  - RF15. O usuário deve poder renomear frames de interesse.
+  - RF16. O usuário deve poder deletar frames de interesse.
+  - RF17. O usuário deve ver todos os frames de interesse organizados em uma lista ou árvore hierárquica.
+  - RF18. Ao clicar em um frame de interesse na lista, o player deve navegar para o frame correspondente no vídeo.
+
+##### 1.4 Ferramentas de Anotação
+###### 1.4.1 Criação de Geometrias
+  - RF19. O sistema deve permitir criar pontos.
+  - RF20. O sistema deve permitir criar retas.
+  - RF21. O sistema deve permitir criar seleções livres (lasso).
+  - RF22. O sistema deve permitir pintar com brush para adicionar ou remover área de uma seleção livre.
+  - RF23. O sistema deve permitir criar ângulos entre três pontos.
+  - RF24. O sistema deve salvar geometrias associadas a um frame de interesse.
+
+###### 1.4.2 Manipulação de Geometrias
+  - RF25. O usuário deve poder mover geometrias existentes.
+  - RF26. O usuário deve poder deletar geometrias.
+  - RF27. O usuário deve poder renomear geometrias.
+  - RF28. O usuário deve poder copiar geometrias entre frames de interesse.
+  - RF29. O sistema deve permitir criar uma reta perpendicular a uma reta existente mediante interação direta.
+
+###### 1.4.3 Medidas e Exportação
+  - RF30. O sistema deve calcular medidas de distância para retas.
+  - RF31. O sistema deve exportar seleções livres e brush como máscaras binárias (.tiff).
+
+##### 1.5 Zoom e Pan
+  - RF32. O sistema deve permitir ampliar regiões específicas do vídeo (zoom in).
+  - RF33. O sistema deve permitir reduzir o zoom (zoom out).
+  - RF34. O sistema deve permitir mover a área visualizada quando houver zoom (pan).
+  - RF35. O sistema deve permitir uso de scroll do mouse para zoom, caso habilitado.
+
+#### 2. Requisitos Não Funcionais (RNF)
+
+##### 2.1 Usabilidade
+  - RNF01. Os principais comandos do player devem ser acessíveis por atalhos de teclado.
+
+##### 2.2 Desempenho
+  - RNF02. O sistema deve carregar vídeos comuns (até 100 MB) em poucos segundos.
+  - RNF03. A navegação frame a frame deve ter latência (<20ms).
+
+##### 2.3 Compatibilidade
+  - RNF04. O sistema deve funcionar com arquivos AVI e MP4 utilizando codecs amplamente utilizados.
+  - RNF05. O software deve funcionar nos sistemas operacionais Windows, macOS e Linux.
+
+##### 2.4 Confiabilidade
+  - RNF05. O sistema deve apresentar mensagens de erro claras quando encontrar formatos não suportados.
+  - RNF07. O sistema deve impedir operações inválidas, como abrir múltiplos vídeos simultaneamente.
+  - RNF08. O sistema deve preservar o estado interno das geometrias ao mudar de frame de interesse.
+
+##### 2.5 Segurança
+  - RNF09. O sistema não deve enviar dados do usuário para servidores externos sem consentimento.
+  - RNF10. Dados exportados devem permanecer locais, salvo ação explícita do usuário.
 
 
 ## 4. Manual de Utilização para Usuários Contemplados
