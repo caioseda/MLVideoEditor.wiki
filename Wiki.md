@@ -94,21 +94,19 @@ Esta seção da Wiki se destina a pessoas que queiram reutilizar, total ou parci
   - RF24. O sistema deve salvar geometrias associadas a um frame de interesse.
 
 ###### 1.4.2 Manipulação de Geometrias
-  - RF25. O usuário deve poder mover geometrias existentes.
-  - RF26. O usuário deve poder deletar geometrias.
-  - RF27. O usuário deve poder renomear geometrias.
-  - RF28. O usuário deve poder copiar geometrias entre frames de interesse.
-  - RF29. O sistema deve permitir criar uma reta perpendicular a uma reta existente mediante interação direta.
+  - RF25. O usuário deve poder deletar geometrias.
+  - RF26. O usuário deve poder renomear geometrias.
+  - RF27. O usuário deve poder copiar geometrias entre frames de interesse.
 
 ###### 1.4.3 Medidas e Exportação
-  - RF30. O sistema deve calcular medidas de distância para retas.
-  - RF31. O sistema deve exportar seleções livres e brush como máscaras binárias (.tiff).
+  - RF28. O sistema deve calcular medidas de distância para retas.
+  - RF29. O sistema deve exportar seleções livres e brush como máscaras binárias (.png).
 
 ##### 1.5 Zoom e Pan
-  - RF32. O sistema deve permitir ampliar regiões específicas do vídeo (zoom in).
-  - RF33. O sistema deve permitir reduzir o zoom (zoom out).
-  - RF34. O sistema deve permitir mover a área visualizada quando houver zoom (pan).
-  - RF35. O sistema deve permitir uso de scroll do mouse para zoom, caso habilitado.
+  - RF30. O sistema deve permitir ampliar regiões específicas do vídeo (zoom in).
+  - RF31. O sistema deve permitir reduzir o zoom (zoom out).
+  - RF32. O sistema deve permitir mover a área visualizada quando houver zoom (pan).
+  - RF33. O sistema deve permitir uso de scroll do mouse para zoom, caso habilitado.
 
 #### 2. Requisitos Não Funcionais (RNF)
 
