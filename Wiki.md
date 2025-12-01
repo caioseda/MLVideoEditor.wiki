@@ -9,7 +9,7 @@ Trata-se de uma prova de conceito parcial, construída para demonstrar a viabili
 
 ## 2. Visão de Projeto
 
-### VideoPlayer
+### Player de vídeo
 #### Cenário 1 – Positivo
 Rayane precisa examinar um exame de videofluoroscopia para preparar uma discussão de caso. Ela abre o VideoML Editor, carrega o vídeo do paciente e usa a barra de progresso para navegar até a fase da deglutição. Quando necessário, alterna entre play e pause enquanto observa o movimento geral. Quando precisa revisar um evento específico, pausa o vídeo e utiliza os botões de avançar e retroceder frame para localizar o momento em que o evento ocorre. Ao identificar o momento exato que deseja destacar, salva o frame de interesse. Por fim, Rayane fecha o video player e realiza suas anotações sobre o caso.
 
