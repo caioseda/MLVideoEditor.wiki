@@ -42,17 +42,16 @@ Um médico segmenta manualmente regiões do bolo alimentar que não foram deglut
 
 Um especialista em exames de videofluoroscopia está segmentando a área laríngea em um frame específico. Durante o processo, ele identifica um pequeno erro e tenta corrigi-lo. No entanto, ao tentar editar a máscara desenhada, percebe que o sistema não oferece uma ferramenta para apagar apenas parte da segmentação: a única opção disponível é remover toda a máscara do frame e refazer o processo. 
 
-## Documentação Técnica do Projeto
-
-Esta seção da Wiki se destina a pessoas que queiram reutilizar, total ou parcialmente, o seu programa. Portanto, ofereça todas as informações necessárias. Os três itens a seguir são os mais utilizados. Escolha com o(a) orientador(a) do projeto quais destes itens devem ser incluídos. Para cada item incluído, crie uma seção específica.
-- Especificação de requisitos funcionais e não-funcionais do sotware
-- Descrição ou modelo de arquitetura, dados, semântica ou outra dimensão relevante do software
-- Descrição ou modelo funcional do software
-- Sobre o código (detalhes da linguagem ou da técnica de programação utilizada, da estratégia de comentários em linha, das diretivas de compilação, se houver, etc.)
-
 ## 3. Documentação Técnica do Projeto
 
 <!-- Falta ainda colocar os req func e nao func, descricao da arquitetura, modelo funcional e sobre o código. -->
+
+<!-- Esta seção da Wiki se destina a pessoas que queiram reutilizar, total ou parcialmente, o seu programa. Portanto, ofereça todas as informações necessárias. Os três itens a seguir são os mais utilizados. Escolha com o(a) orientador(a) do projeto quais destes itens devem ser incluídos. Para cada item incluído, crie uma seção específica.
+- Especificação de requisitos funcionais e não-funcionais do sotware
+- Descrição ou modelo de arquitetura, dados, semântica ou outra dimensão relevante do software
+- Descrição ou modelo funcional do software
+- Sobre o código (detalhes da linguagem ou da técnica de programação utilizada, da estratégia de comentários em linha, das diretivas de compilação, se houver, etc.)-->
+
 
 ## 4. Manual de Utilização para Usuários Contemplados
 ### Player de Vídeo
